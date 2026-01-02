@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhezu Agency – Ne kujdesemi për biznesin tuaj</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+   (function(){ emailjs.init("YOUR_USER_ID"); })(); 
+</script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">Dhezu Agency</div>
+  <ul class="navbar">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Shërbimet</a></li>
+    <li><a href="#contact">Kontakti</a></li>
+  </ul>
+  <div class="hamburger"><i class="fas fa-bars"></i></div>
+</nav>
+
+<!-- Hero Section -->
+<header id="home" class="hero">
+  <canvas id="hero-bg"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <svg class="hero-svg" viewBox="0 0 200 200">
+      <polygon points="100,10 40,198 190,78 10,78 160,198" stroke="#00f0ff" stroke-width="2" fill="transparent"/>
+    </svg>
+    <h1>Dhezu Agency</h1>
+    <p>Ne kujdesemi për biznesin tuaj</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Na kontaktoni</button>
+  </div>
+</header>
+
+<!-- Services Section -->
+<section id="services">
+  <h2>Shërbimet Tona</h2>
+  <div class="services">
+    <div class="service-box">
+      <i class="fas fa-bullhorn fa-2x"></i>
+      <h3>Menaxhimi i Rrjeteve Sociale</h3>
+      <p>Rrisim angazhimin dhe shikueshmërinë e biznesit tuaj.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-pencil-alt fa-2x"></i>
+      <h3>Krijimi i Përmbajtjes</h3>
+      <p>Krijojmë grafika, video dhe postime që dallohen nga konkurenca.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-chart-line fa-2x"></i>
+      <h3>Fushatat & Reklamat</h3>
+      <p>Fushata të targetuara që rrisin markën dhe shitjet tuaja.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Na Kontaktoni</h2>
+  <form id="contact-form">
+    <input type="text" name="user_name" placeholder="Emri juaj" required>
+    <input type="email" name="user_email" placeholder="Email-i juaj" required>
+    <textarea name="message" placeholder="Mesazhi juaj" required></textarea>
+    <button type="submit">Dërgo Mesazh</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Dhezu Agency | Ne kujdesemi për biznesin tuaj</p>
+  <div class="social">
+    <a href="https://www.facebook.com/profile.php?id=61584323696130" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/dhezu_agency/" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-linkedin-in"></i>
+    </a>
+  </div>
+</footer>
+
+<!-- Skriptet -->
+<script src="script.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
